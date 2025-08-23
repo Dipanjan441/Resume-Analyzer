@@ -1,7 +1,35 @@
 @import "tailwindcss";
 
-body{
-  background-color: black;
+body {
+  background: linear-gradient(90deg, #1e3a8a 0%, #10b981 100%);
   border: 0;
   padding: 0;
+}
+
+@layer components {
+  .navbar {
+    @apply opacity-90 flex flex-col rounded-lg bg-white px-4 md:px-8 py-4 shadow-lg transition-all duration-500 ease-in-out;
+  }
+  .main-nav {
+    @apply flex items-center justify-between;
+  }
+
+  .navbar-title {
+    @apply text-3xl font-bold text-green-500 text-shadow-gray-400
+  }
+
+  /* Navbar menu (desktop) */
+  .navbar-menu {
+    @apply hidden md:flex space-x-6 font-medium text-blue-900;
+  }
+
+  /* Navbar menu item */
+  .navbar-item {
+    @apply cursor-pointer hover:text-emerald-500 transition-colors;
+  }
+
+  /* Mobile menu toggle */
+  .navbar-toggle {
+    @apply md:hidden cursor-pointer text-gray-700 text-2xl;
+  }
 }

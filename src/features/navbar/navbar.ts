@@ -1,0 +1,1 @@
+export const NAVBAR_ITEMS = ['Home','Analyze','Create Resume','My Resumes'];
